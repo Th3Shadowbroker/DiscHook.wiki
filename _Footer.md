@@ -1,1 +1,1 @@
-* [Event-System](/Using-DiscHooks-event-system)
+* [Event-System](Th3Shadowbroker/DiscHook/wiki/Using-DiscHooks-event-system)
